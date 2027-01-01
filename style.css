@@ -123,10 +123,8 @@ footer { border-top: 1px solid var(--linha); background: var(--cartao); padding-
 .nota { margin-top: 1.5rem; font-size: 0.97rem; color: var(--tinta-2); }
 
 /* The drawn phones: 393 points wide, as a real one, and --p is one point. Always light. */
-.passos.seis { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
 .tel { container-type: inline-size; position: relative; width: 100%; max-width: 15.5rem; aspect-ratio: 393 / 852; margin: 4px auto; border-radius: 2.5rem; background: #fff; box-shadow: 0 0 0 5px #0c0d0e, 0 0 0 7px #8d9296, 0 14px 30px rgb(0 0 0 / 0.22); overflow: hidden; }
 .tel.and { border-radius: 1.8rem; box-shadow: 0 0 0 5px #0c0d0e, 0 0 0 6.5px #5b6063, 0 14px 30px rgb(0 0 0 / 0.22); }
-.seis .tel { max-width: 17rem; }
 .visor { --p: calc(100cqw / 393); position: absolute; inset: 0; overflow: hidden; color: #17181a; font: 400 calc(var(--p) * 17)/1.25 -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Inter", "Helvetica Neue", Arial, sans-serif; }
 .visor b { font-weight: 600; }
 .visor em, .visor i, .visor u { font-style: normal; text-decoration: none; }
@@ -226,11 +224,6 @@ html[lang^="en"] .visor .pagina { background-image: url("en/img/signin.webp"); }
 .caixa > b { font-size: calc(var(--p) * 23); font-weight: 500; }
 .fim { display: flex; justify-content: end; gap: calc(var(--p) * 10); color: #0b57d0; font-weight: 600; font-size: calc(var(--p) * 15); }
 .fim span { padding: calc(var(--p) * 9) calc(var(--p) * 14); border-radius: 99px; }
-.pc { border: 6px solid #1b1f1d; border-radius: 14px; overflow: hidden; background: #fff; color: #1a1c1b; max-width: 46rem; margin-top: 2rem; }
-.pc .barra { display: flex; align-items: center; gap: 0.6rem; padding: 0.55rem 0.8rem; background: #eef0ee; font: 500 0.85rem var(--texto); }
-.pc .endereco { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.25rem 0.35rem 0.25rem 0.9rem; border-radius: 99px; background: #fff; }
-.pc .endereco span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.pc .aqui { padding: 0.2rem 0.7rem; border-radius: 99px; outline: 3px solid #d9480f; background: #fff0e6; font-weight: 700; }
 
 .perguntas { width: 100%; max-width: 46rem; margin-top: 1.5rem; }
 details { border-top: 1px solid var(--linha); }
