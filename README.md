@@ -12,7 +12,7 @@ Plain HTML, CSS and JavaScript, with nothing to build.
 ## How it works
 
 - **Language** (`lingua.js`): devices in Portuguese get the Portuguese pages, all others get `en/`. The language picked with the PT/EN button is remembered.
-- **Access** (`acesso.js`): "Ask for access" shows the email address to write to.
+- **Access** (`acesso.js`): "Ask for access" shows the email address to write to. People who already have access go to the install page.
 
 ## Changing it
 
